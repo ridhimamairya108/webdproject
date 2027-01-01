@@ -69,3 +69,12 @@ footer p{margin:5px}
 
 /* Footer navigation */
 .site-footer{padding:38px 6% 18px;text-align:left;margin-top:35px}.footer-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}.footer-about h2{color:#dfc7ff;margin-bottom:10px}.footer-about p{max-width:360px;color:#eee}.footer-links{display:flex;flex-direction:column;gap:8px}.footer-links h3{color:#dfc7ff;margin-bottom:5px;font-size:17px}.footer-links a:hover,.back-top:hover{text-decoration:underline;color:white}.footer-bottom{max-width:1160px;margin:28px auto 0;padding-top:15px;border-top:1px solid #ffffff33;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.back-top{font-weight:bold}@media(max-width:600px){.footer-inner{grid-template-columns:1fr 1fr;gap:24px}.footer-about{grid-column:1/-1}.footer-bottom{justify-content:center;text-align:center;flex-direction:column}}
+/* Expanded catalogue and bookshop */
+.book-series{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:20px 0 30px}
+.book-series a{padding:9px 14px;border-radius:20px;background:var(--lav);color:var(--deep);font-weight:bold;text-decoration:none}
+.book-series a:hover{background:var(--purple);color:white}
+.book-group{padding:18px 0;scroll-margin-top:20px}
+.book-detail{background:white;border:1px solid #e5d8f5;border-radius:10px;padding:15px 18px;margin:10px 0}
+.book-detail summary{font-weight:bold;color:var(--deep);cursor:pointer}
+.book-detail p{margin:10px 0;color:var(--muted)}
+.book-card p:not(.price){font-size:13px;color:var(--muted);margin:8px 0 12px}
